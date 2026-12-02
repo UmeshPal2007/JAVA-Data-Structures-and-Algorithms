@@ -18,15 +18,16 @@ class LinkL { // Outer Class
             size++;
         }
     }
+    //=========================== Insertion ==========================//
 
-    // Insertion Function : Insert a node at the beginning of the list
+    // Insert a node at the beginning of the list 
     public void addFirst(String data) {
         Node newNode = new Node(data);
         newNode.next = head;
         head = newNode;
     }
 
-    // Insertion Function : Insert a node at the end of the list
+    // Insert a node at the end of the list
     public void addLast(String data) {
         Node newNode = new Node(data);
 
@@ -43,7 +44,9 @@ class LinkL { // Outer Class
         lastNode.next = newNode;
     }
 
-    // Deletion Function : Delete a node at the beginning of the list
+    //=========================== Deletion ==========================//
+
+    // Delete a node at the beginning of the list
     public void removeFirst() {
         if (head == null) {
             System.out.println("Empty List, nothing to delete");
@@ -54,7 +57,7 @@ class LinkL { // Outer Class
         size--;
     }
 
-    // Deletion Function : Delete a node from the end of the list
+    // Delete a node from the end of the list
     public void removeLast() {
         if (head == null) {
             System.out.println("Empty List, nothing to delete");
@@ -95,7 +98,8 @@ class LinkL { // Outer Class
     public int getSize() {
         return size;
     }
-
+    
+    
     // Main Driver Function
     public static void main(String args[]) {
         LinkL list = new LinkL();
